@@ -1,0 +1,17 @@
+{
+  "name": "meeting-brief",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Meeting transcript to grounded action items",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node --env-file-if-exists=.env scripts/local.mjs",
+    "test": "npm run build && node --test",
+    "check": "npm test",
+    "dev": "node scripts/build.mjs && node --env-file-if-exists=.env scripts/local.mjs"
+  }
+}
