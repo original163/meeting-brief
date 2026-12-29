@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Конспект — итоги встреч</title><meta name="description" content="Из текста встречи в понятные решения и задачи с подтверждениями.">
+<style>
+:root{color-scheme:light;--ink:#172821;--muted:#60716b;--green:#146c55;--line:#dce7e1;--bg:#edf3ef;--paper:#fff;--light:#e6f3eb;font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg)}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.65}.review-badge{display:inline-block;background:#fff2c8;color:#805d1a;border:1px solid #efdda6;padding:4px 8px;border-radius:6px;max-width:100%;font-size:.82rem;margin-top:8px}.unverified{background:#fffcf1;border:1px dashed #e2d19f;border-radius:12px;padding:14px 16px;margin-bottom:10px}.unverified p{margin:4px 0;color:#745710;font-size:.86rem}.review-section{margin-top:24px}.loading [role=status]{font-size:1.04rem;min-height:1.7rem;color:#315b4c;font-weight:650}button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #61a68c;outline-offset:3px}header{background:#173f34;color:#fff;padding:19px max(24px,calc((100vw - 1200px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:10px;align-items:center;font-size:1.04rem;font-weight:720;letter-spacing:-.03em}.brand svg{width:26px;height:26px}.privacy{font-size:.875rem;color:#c5e1d7;display:flex;align-items:center;gap:7px}.privacy svg{width:16px;height:16px}main{max-width:1250px;margin:auto;padding:43px 24px 24px}.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}.intro h1{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.06em;margin:0 0 9px}.intro p{margin:0;color:var(--muted);max-width:690px}.tag{border:1px solid #bbd2c7;color:#335f50;border-radius:20px;padding:7px 12px;font-size:.82rem;white-space:nowrap;align-self:start}.workspace{display:grid;grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);gap:22px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 9px 28px #284f3b08;overflow:hidden}.cardheader{padding:22px 24px 14px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.cardheader h2{margin:0;font-size:1.18rem;letter-spacing:-.035em}.cardheader p{font-size:.9rem;color:var(--muted);margin:3px 0 0}.cardbody{padding:0 24px 24px}.subtle{padding:8px 12px;border:1px solid var(--line);background:#fff;color:var(--green);font-weight:620;font-size:.88rem;border-radius:9px;white-space:nowrap}.subtle:hover{background:#eff7f3}label{color:#40554c;font-size:.875rem;font-weight:600;display:block;margin:10px 0 5px}textarea{width:100%;height:345px;resize:vertical;min-height:180px;padding:15px 16px;border:1px solid #cddcd3;border-radius:12px;background:#fcfdfc;line-height:1.65;color:#182b21}textarea::placeholder{color:#91a096}.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 15px;color:var(--muted);font-size:.82rem}.text-button{border:0;background:transparent;color:var(--green);font-weight:620;padding:0;cursor:pointer}.primary{display:flex;gap:9px;align-items:center;justify-content:center;min-height:51px;width:100%;background:var(--green);border:1px solid #146148;border-radius:11px;color:#fff;font-weight:700;letter-spacing:-.015em}.primary:hover:not(:disabled){background:#0d5845}.primary svg{height:20px;width:20px}.fineprint{font-size:.8rem;color:var(--muted);margin:12px 0 0}.alert{background:#fff4f1;color:#903820;border:1px solid #f1c9bd;border-radius:10px;padding:12px;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.warning{background:#fff9e6;color:#745710;border:1px solid #efdba5}.hidden,[hidden]{display:none!important}.access{margin:8px 0 12px}.access input{width:100%;padding:11px 12px;border:1px solid #cddcd3;border-radius:9px}.result-card{min-height:540px}.result-card .cardheader{border-bottom:1px solid var(--line);padding-bottom:18px}.result-card .cardbody{padding-top:22px}.empty{height:420px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted)}.empty-symbol{width:80px;height:80px;display:grid;place-items:center;margin:0 auto 15px;background:#e6f3eb;color:#457c65;border-radius:24px}.empty-symbol svg{width:39px;height:39px}.empty h3{margin:0 0 8px;color:#284239;font-size:1.25rem}.empty p{max-width:325px;margin:0 auto 12px}.loading{height:420px;display:grid;place-items:center;text-align:center}.spinner{width:43px;height:43px;border:4px solid #dcebe1;border-top-color:var(--green);border-radius:50%;margin:0 auto 15px;animation:rotate .9s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;font-size:1.03rem;font-weight:730}.sectiontitle span{background:var(--light);color:var(--green);padding:3px 10px;border-radius:20px;font-size:.82rem}.summary{font-size:1.025rem;background:#eef7f1;border-left:3px solid #58a987;border-radius:7px;padding:15px 17px;margin:0 0 26px;white-space:pre-wrap;overflow-wrap:anywhere}.task{padding:16px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;background:#fff}.task-title{display:flex;gap:10px;font-weight:690;line-height:1.42;white-space:pre-wrap;overflow-wrap:anywhere}.tick{display:grid;place-items:center;flex:0 0 24px;width:24px;height:24px;background:#e8f2eb;color:#467e61;border-radius:7px;font-size:.85rem}.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 7px}.details dt{color:var(--muted);font-size:.82rem}.details dd{margin:0;font-size:.93rem;overflow-wrap:anywhere}.missing{color:#839189;font-size:.88rem}.evidence{border-top:1px solid var(--line);margin-top:11px;padding-top:9px;color:#48675b;font-size:.86rem}.evidence summary{cursor:pointer;font-weight:640}.evidence blockquote{margin:8px 0 0;padding-left:10px;border-left:2px solid #bed9cc;color:#5a7165;white-space:pre-wrap;overflow-wrap:anywhere}.result-meta{font-size:.82rem;color:#63766b;margin-top:18px}.no-tasks{border:1px dashed #c5d6cb;border-radius:12px;color:#52675a;padding:20px;text-align:center}.sample-mark{border:1px solid #dfcfab;color:#805d1a;background:#fff8e6;border-radius:9px;padding:10px;font-size:.85rem;margin-bottom:18px}.footer{display:flex;justify-content:space-between;gap:15px;align-items:center;color:#718077;font-size:.8rem;margin:20px 2px}.toast{position:fixed;right:22px;bottom:22px;background:#173f34;color:white;padding:13px 15px;border-radius:11px;box-shadow:0 5px 25px #0002;z-index:9}@media(max-width:850px){.workspace{grid-template-columns:1fr}.intro{display:block}.tag{display:inline-block;margin-top:10px}.result-card{min-height:auto}.empty,.loading{height:270px}}@media(max-width:480px){main{padding:26px 13px 20px}header{padding:16px 15px}.privacy{font-size:.75rem}.privacy svg{display:none}.cardheader{padding:18px 15px 14px}.cardbody{padding:0 15px 18px}.card{border-radius:14px}textarea{height:250px}.subtle{font-size:.8rem;padding:8px}.details{grid-template-columns:1fr}.footer{align-items:flex-start;flex-direction:column;gap:4px}}@media(prefers-reduced-motion:reduce){.spinner{animation:none}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="3" y="2" width="22" height="24" rx="6" stroke="currentColor" stroke-width="2"/><path d="M8 9h12M8 14h12M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Конспект</div><div class="privacy"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2l6 2.5V10c0 3.5-2.7 5.8-6 7.5C6.7 15.8 4 13.5 4 10V4.5L10 2z" stroke="currentColor" stroke-width="1.5"/><path d="M7.1 9.5l2 2 4-4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Без сохранения встреч</div></header>
+<main><div class="intro"><div><h1>Понятные итоги встреч.</h1><p>Вставьте расшифровку, чтобы получить краткое резюме и список конкретных задач. Только то, о чём действительно договорились.</p></div><div class="tag">AI · рабочее пространство</div></div>
+<div class="workspace">
+<section class="card"><div class="cardheader"><div><h2>Текст встречи</h2><p>Исходные данные для анализа</p></div></div><div class="cardbody">
+<form id="meeting-form" novalidate>
+<label for="transcript">Расшифровка встречи</label><textarea id="transcript" placeholder="Например: команда обсудила запуск первой версии. Аня подготовит макет, Борис проверит форму…" maxlength="15000" aria-describedby="counter fineprint"></textarea>
+<div class="meta"><span id="counter">0 из 15 000 символов</span><button class="text-button" id="clear" type="button">Новая расшифровка</button></div>
+<div id="access" class="access" hidden><label for="access-code">Код доступа к демо</label><input id="access-code" type="password" autocomplete="off" placeholder="Код от автора"></div>
+<div id="setup" class="alert warning" hidden>AI-модель пока не подключена. Доступен просмотр примера интерфейса; живой анализ требует серверного ключа.</div>
+<div id="error" class="alert" role="alert" hidden></div>
+<button class="primary" id="submit" type="submit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="button-label">Подготовить итоги</span></button>
+<p class="fineprint" id="fineprint">Текст передаётся серверу и выбранному AI-провайдеру. Не вставляйте конфиденциальную информацию. Приложение не сохраняет расшифровки.</p>
+</form>
+</div></section>
+<section class="card result-card" aria-labelledby="result-heading"><div class="cardheader"><div><h2 id="result-heading">Итоги встречи</h2><p>Резюме и следующие действия</p></div><button class="subtle" id="copy" type="button" hidden>Копировать</button></div>
+<div class="cardbody" id="output" aria-live="polite">
+<div id="empty" class="empty"><div><div class="empty-symbol"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="6" stroke="currentColor" stroke-width="3"/><path d="m16 17 2 2 4-4m-6 11 2 2 4-4m3-7h7m-7 9h7m-16 8h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>От текста к действиям</h3><p>Здесь появятся главное решение встречи и задачи. Ответственные и сроки будут указаны, если они прозвучали.</p><button class="text-button" id="preview" type="button">Посмотреть пример результата</button></div></div>
+<div id="loading" class="loading" hidden><div><div class="spinner"></div><strong>Работаем над итогами</strong><p id="loading-message" role="status" aria-live="polite" aria-atomic="true">Анализируем встречу…</p><p style="color:var(--muted)">Запрос ещё выполняется. Это подсказки ожидания, не отчёт о завершённых этапах.</p></div></div>
+<div id="result" hidden><div id="sample-mark" class="sample-mark" hidden>Иллюстрация ожидаемого результата — не ответ AI на текущий текст.</div><div id="review-warning" class="alert warning" hidden></div><h3 class="sectiontitle">Резюме встречи</h3><div id="summary" class="summary"></div><h3 class="sectiontitle">Подтверждённые задачи <span id="task-count"></span></h3><div id="tasks"></div><section id="unverified-section" class="review-section" hidden><h3 class="sectiontitle">Требует уточнения <span id="unverified-count"></span></h3><p style="color:var(--muted);font-size:.9rem">Предложения модели без найденной подтверждающей цитаты. Ответственные и сроки не проверены; это не подтверждённые договорённости.</p><div id="unverified-tasks"></div></section><div id="result-meta" class="result-meta"></div></div>
+<div id="failed" class="empty" hidden><div><div class="empty-symbol">!</div><h3>Не удалось подготовить итоги</h3><p class="alert" id="failed-reason" hidden></p><p>Текст сохранился в поле слева. Исправьте ошибку и повторите запрос.</p><button class="text-button" id="retry" type="button">Повторить анализ</button></div></div>
+</div></section>
+</div>
+<footer class="footer"><span>Конспект · тестовый проект</span><span>Задачи с подтверждающими цитатами · версия 1.0.3</span></footer>
+</main><div class="toast" id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const form=$('meeting-form'), input=$('transcript'), button=$('submit'), error=$('error'), clear=$('clear');
+let busy=false,current=null,toastTimer,loadingTimer=null;
+const loadingMessages=['Разбираем, кто есть кто…','Определяем задачи…','Сверяем договорённости…','Упаковываем итоги…'];
+function count(){$('counter').textContent=input.value.length.toLocaleString('ru-RU')+' из 15 000 символов'}
+function state(name){for(const id of ['empty','loading','result','failed']) $(id).hidden=id!==name;$('copy').hidden=name!=='result'}
+function showError(message){error.textContent=message;error.hidden=!message;const reason=$('failed-reason');reason.textContent=message;reason.hidden=!message}
+function textNode(tag,text,cls){const node=document.createElement(tag);node.textContent=text;if(cls)node.className=cls;return node}
+function stopLoading(){if(loadingTimer!==null){clearInterval(loadingTimer);loadingTimer=null}}
+function startLoading(){
+  stopLoading();
+  const reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('loading-message').textContent=reduced?'Анализируем встречу…':loadingMessages[0];
+  if(!reduced){let index=0;loadingTimer=setInterval(()=>{index=(index+1)%loadingMessages.length;$('loading-message').textContent=loadingMessages[index]},2300)}
+}
+function updateBusy(value){
+  busy=value;button.disabled=value;clear.disabled=value;input.readOnly=value;
+  $('button-label').textContent=value?'Готовим итоги…':'Подготовить итоги';
+  form.setAttribute('aria-busy',String(value));
+  if(value)startLoading();else stopLoading()
+}
+function toast(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2400)}
+function warningText(warnings){
+  if(!warnings)return '';
+  const count=v=>Number.isSafeInteger(v)&&v>0?v:0;
+  const parts=[];
+  if(count(warnings.excludedTasks))parts.push('Задачи, требующие уточнения: '+count(warnings.excludedTasks)+'.');
+  if(count(warnings.unsupportedOwners))parts.push('Не подтверждено ответственных: '+count(warnings.unsupportedOwners)+'.');
+  if(count(warnings.unsupportedDeadlines))parts.push('Не подтверждено сроков: '+count(warnings.unsupportedDeadlines)+'.');
+  return parts.length?parts.join(' ')+' Проверьте результат по исходному тексту или повторите анализ.':'';
+}
+function render(data,sample=false){
+  const review=warningText(data.warnings);$('review-warning').textContent=review;$('review-warning').hidden=!review;
+  current=data;$('sample-mark').hidden=!sample;$('summary').textContent=data.summary;
+  const unverified=Array.isArray(data.unverifiedTasks)?data.unverifiedTasks:[];
+  const pending=Number.isSafeInteger(data.warnings?.excludedTasks)?Math.max(data.warnings.excludedTasks,unverified.length):unverified.length;
+  $('task-count').textContent=String(data.tasks.length);
+  $('tasks').replaceChildren();
+  if(!data.tasks.length)$('tasks').append(textNode('div',pending?'Подтверждённых задач не найдено. Проверьте раздел «Требует уточнения».':'Задачи не обсуждались. Встреча не содержит согласованных поручений.','no-tasks'));
+  $('unverified-section').hidden=!pending;
+  $('unverified-count').textContent=String(pending);
+  $('unverified-tasks').replaceChildren();
+  for(const candidate of unverified){
+    const block=document.createElement('article');block.className='unverified';
+    block.append(textNode('strong',candidate.title),textNode('p','Требует уточнения: подтверждающая цитата не найдена.'));$('unverified-tasks').append(block);
+  }
+  if(pending>unverified.length)$('unverified-tasks').append(textNode('p','Не удалось восстановить формулировку ещё задач: '+(pending-unverified.length)+'. Повторите анализ.','missing'));
+  for(const [index,task] of data.tasks.entries()){
+    const item=document.createElement('article');item.className='task';
+    const title=document.createElement('div');title.className='task-title';title.append(textNode('span',String(index+1),'tick'),textNode('span',task.title));
+    const dl=document.createElement('dl');dl.className='details';
+    for(const [label,value] of [['Ответственный',task.owner],['Срок',task.deadline]]){
+      const wrap=document.createElement('div');wrap.append(textNode('dt',label),textNode('dd',value||'Не указан',value?'':'missing'));dl.append(wrap)
+    }
+    const details=document.createElement('details');details.className='evidence';details.append(textNode('summary','Подтверждение в тексте'),textNode('blockquote',task.evidence));
+    if(task.ownerEvidence&&task.ownerEvidence!==task.evidence){details.append(textNode('p','Контекст ответственного'),textNode('blockquote',task.ownerEvidence));}
+    item.append(title,dl,details);
+    if(Array.isArray(task.issues)&&task.issues.length){
+      const parts=task.issues.map(x=>x==='owner'?'ответственный':x==='deadline'?'срок':'').filter(Boolean);
+      if(parts.length)item.append(textNode('div','Требует уточнения: '+parts.join(', '),'review-badge'));
+    }
+    $('tasks').append(item)
+  }
+  $('result-meta').textContent=sample?'Демонстрационные данные':('Обработано моделью '+data.model+' · проверьте результат перед использованием.');
+  state('result');
+}
+input.addEventListener('input',()=>{count();showError('');if(!busy){current=null;state('empty')}});
+function resetMeeting(){
+  if(busy)return;
+  input.value='';$('access-code').value='';current=null;count();showError('');stopLoading();
+  $('summary').textContent='';$('tasks').replaceChildren();$('unverified-tasks').replaceChildren();
+  $('task-count').textContent='';$('unverified-count').textContent='';$('review-warning').textContent='';$('review-warning').hidden=true;
+  $('unverified-section').hidden=true;$('sample-mark').hidden=true;$('result-meta').textContent='';
+  $('loading-message').textContent='Анализируем встречу…';updateBusy(false);state('empty');input.focus();
+}
+clear.addEventListener('click',resetMeeting);
+$('preview').addEventListener('click',()=>{render({summary:'Команда договорилась выпустить первую версию в пятницу.',tasks:[{title:'Подготовить макет',owner:'Аня',deadline:null,evidence:'Аня подготовит макет'},{title:'Проверить форму',owner:'Борис',deadline:null,evidence:'Борис проверит форму'}]},true)});
+$('retry').addEventListener('click',()=>form.requestSubmit());
+$('copy').addEventListener('click',async()=>{
+ if(!current)return;
+ const review=warningText(current.warnings), unverified=current.unverifiedTasks||[], pending=current.warnings?.excludedTasks||unverified.length;
+ const text=[...(review?['ВНИМАНИЕ: '+review,'']:[]),'РЕЗЮМЕ ВСТРЕЧИ',current.summary,'','ПОДТВЕРЖДЁННЫЕ ЗАДАЧИ',...(current.tasks.length?current.tasks.map((t,i)=>(i+1)+'. '+t.title+' | Ответственный: '+(t.owner||'не указан')+' | Срок: '+(t.deadline||'не указан')):[pending?'Подтверждённых задач не найдено.':'Задачи не обсуждались.']),...(pending?['','ТРЕБУЕТ УТОЧНЕНИЯ (НЕ ПОДТВЕРЖДЕНО)',...unverified.map(t=>'- '+t.title+' | Нет подтверждающей цитаты')]:[])].join('\n');
+ try{await navigator.clipboard.writeText(text);toast('Итоги скопированы')}catch{toast('Не получилось скопировать. Выделите текст вручную.')}
+});
+fetch('/api/status',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(s=>{if(s){$('access').hidden=!s.accessCodeRequired;$('setup').hidden=s.configured}}).catch(()=>{});
+form.addEventListener('submit',async e=>{
+ e.preventDefault();if(busy)return;
+ const transcript=input.value.trim();
+ if(!transcript){showError('Введите текст встречи.');input.focus();return}
+ if(transcript.length>15000){showError('Лимит: 15 000 символов. Сократите расшифровку.');return}
+ if(!$('access').hidden&&!$('access-code').value){showError('Введите код доступа к демо.');$('access-code').focus();return}
+ showError('');state('loading');updateBusy(true);current=null;
+ try{
+  const res=await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({transcript,accessCode:$('access-code').value})});
+  let data;try{data=await res.json()}catch{throw Error('Сервер вернул неожиданный ответ (HTTP '+res.status+'). Повторите попытку.')}
+  if(!res.ok) throw Error(data.error?.message||'Не удалось обработать встречу. Попробуйте ещё раз.');
+  if(typeof data.summary!=='string'||!Array.isArray(data.tasks))throw Error('Получен неполный ответ. Попробуйте ещё раз.');
+  render(data);
+ }catch(e){showError(e.message==='Failed to fetch'?'Нет соединения с сервером. Проверьте сеть и повторите попытку.':e.message||'Ошибка сервера. Повторите попытку.');state('failed')}
+ finally{updateBusy(false)}
+});
+count();
+</script></body></html>
